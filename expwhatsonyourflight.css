@@ -1,0 +1,229 @@
+body {
+  background-image: url(https://c.ekstatic.net/ecl/food/seafood-meal-first-class-black-and-white-d1920x1159.jpg?h=L362FnrfWDR3jXt-jyeIsw);
+  margin: 0;
+  padding: 0;
+}
+
+.A1 {
+  display: grid;
+  height: 400px;
+  /* background-color: red; */
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  
+}
+
+.AA1 {
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0px 0px 10px #7a7a7a;
+  width: 1100px;
+  height: 186px;
+  margin-left: 133px;
+  margin-top: -55px;
+}
+
+.A2 {
+  padding-top: 20px;
+  display: flex;
+  gap: 500px;
+}
+.A2 button {
+  height: 29px !important;
+  width: 154px !important;
+  background-color: white;
+  border: none;
+  box-shadow: 0px 1px 1px 2px #7a7a7a;
+  justify-content: center;
+  align-items: center;
+}
+.A2 a {
+  color: red;
+  padding-left: 25px;
+  padding-top: 7px;
+}
+
+.inbut {
+  display: flex;
+  gap: 20px;
+  padding-left: 25px;
+  padding-top: 30px;
+}
+
+.inbut button {
+  height: 68px;
+  border-radius: 5px;
+  border: none;
+  background-color: rgb(218, 7, 7);
+  color: white;
+  font-weight: bolder;
+  font-size: 15px;
+  width: 155px;
+  border-color: #c2c0c0;
+}
+.inbut input {
+  height: 63px;
+  width: 267px;
+  border-radius: 5px;
+  border: none;
+  box-shadow: 1px 1px 1px 1px grey;
+  border-top: 1px solid grey;
+  border-left: 1px solid grey;
+  justify-content: center;
+}
+
+.nav2 {
+  display: flex;
+  background-color: #333333;
+  height: 55px;
+  align-items: center;
+}
+
+.nav2-b {
+  display: flex;
+  gap: 30px;
+  margin-left: 125px;
+  align-items: center;
+}
+.nav2-b img {
+  margin-top: 70px;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.links button {
+  text-decoration: none;
+  color: white;
+  font-weight: bolder;
+  height: 57px;
+  background-color: transparent;
+  border: none;
+}
+.exp {
+  border: 1px;
+  background-color: rgb(37, 37, 37);
+  box-shadow: 0px 0px 10px grey;
+}
+
+.icons {
+  display: flex;
+  gap: 30px;
+  margin-left: 260px;
+}
+.icons span {
+  font-weight: bolder;
+  color: white;
+}
+
+.scope {
+  padding-top: 7px;
+}
+
+.lastpart{
+    height: 800px;
+    background-color: #333333;
+    padding-top: 50px;
+    overflow-y: hidden;
+}
+.lastpart hr{
+    /* color: solid red !important; */
+    height: 0 !important;
+}
+
+.lgrid{
+    display: grid;
+    color:#918f8f;
+    line-height: 1.2;
+}
+.lgrid p{
+    color: white;
+    font-weight: bold;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.lastp1{
+    display: flex;
+    gap: 150px;
+    margin-left: 140px;
+}
+
+.lastp2{
+    display: flex;
+    gap: 100px;
+    margin-left: 140px;
+    padding-right: 140px;
+}
+
+.ngrid{
+    display: grid;
+    color:#918f8f;
+}
+.lastp3{
+    display: flex;
+    gap: 80px;
+    margin-left: 140px;
+    line-height: -5px;
+}
+
+.ngrid input{
+    height: 40px;
+    width: 240px;
+    border: none;
+}
+.ngrid button{
+    height: 40px;
+    color: white;
+    background-color: transparent;
+    border-color: white;
+}
+.ngrid button:hover{
+    background-color: white;
+    color: black;
+    border: none;
+}
+
+.appicons{
+    display: flex;
+    gap: 1px;
+}
+.lastp3 p{
+    color: white;
+    font-weight: bold;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+.appicons a {
+    margin-top: -60px;
+}
+
+.appstore{
+    line-height: 3;
+}
+
+.lastpart hr{
+    width: 1100px;
+    margin-left: 140px;
+}
+
+.lastlyy{
+    display: flex;
+    margin-left: 140px;
+    margin-top: -100px;
+}
+
+.lastlyy a {
+    font-size: 14px;
+    color:#838282
+}
+.lastlyy span{
+    gap: 800px;
+}
+.unknown{
+    display: flex;
+    gap: 40px;
+}
+
+
