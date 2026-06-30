@@ -130,9 +130,15 @@ body {
     padding-top: 50px;
     overflow-y: hidden;
 }
+
+
+.lastpart{
+    height: 856px;
+    background-color: #333333;
+    padding-top: 50px;
+}
 .lastpart hr{
-    /* color: solid red !important; */
-    height: 0 !important;
+    color: #838282;
 }
 
 .lgrid{
@@ -221,9 +227,8 @@ body {
 .lastlyy span{
     gap: 800px;
 }
+
 .unknown{
     display: flex;
     gap: 40px;
 }
-
-
